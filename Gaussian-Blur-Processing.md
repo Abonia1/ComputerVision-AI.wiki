@@ -7,8 +7,8 @@ By applying a slight blur, we can remove the highest-frequency information (a.k.
 
 <br>
 Steps to generate a blur:
-    1.Select a pixel in the photo and determine it’s value
-    2.Find the values for the selected pixel’s local neighbors (we can arbitrarily define the size of this “local region”, but it’s typically fairly small)
-    3.Take the value of the original pixel and the neighbor pixels and average them together using some weighting system
-    4.Replace the value of the original pixel with the outputted averaged value
-    5.Do this for all pixels
+    1.Select a pixel in the photo and determine it’s value<br>
+    2.Find the values for the selected pixel’s local neighbors (we can arbitrarily define the size of this “local region”, but it’s typically fairly small)<br>
+    3.Take the value of the original pixel and the neighbor pixels and average them together using some weighting system<br>
+    4.Replace the value of the original pixel with the outputted averaged value<br>
+    5.Do this for all pixels<br>
