@@ -17,6 +17,14 @@ f the selected pixel is an edge, the difference between the left and right pixel
 
 These differences are called gradients, and we can compute the total gradient by essentially using the Pythagorean Theorem to add up the individual contributions from the vertical and horizontal gradients. In other words, we can say that the total gradient²= the vertical gradient²+ the horizontal gradient².
 So, for example, let’s say the vertical gradient = 22 and the horizontal gradient = 143, then the total gradient = sqrt(22²+143²) = ~145.
+To find important edges, we set two thresholds: A high threshold and a low threshold. Let’s say the high threshold is 200 and the low threshold is 150.
+
+For any total gradient that has a value greater than the high threshold of 200, that pixel automatically is considered an edge and is converted to pure white (255). For any total gradient that has a value less than the low threshold of 155, that pixel automatically is considered “not an edge” and is converted to pure black (0).
+
+For any gradient in between 150 and 200, the pixel is counted as an edge only if it is directly touching another pixel that has already been counted as an edge.
+
+The assumption here is that if this soft edge is connected to the hard edge, it is probably part of the same object.
+
 The image proceessed after applying canny edge filter look like the below:<br>
 ![canny edge filtered img](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDCan1oHMoytPIXCiPwjRUeA0pH9LDKkukrzgpbZx94AMms7r8)
 
