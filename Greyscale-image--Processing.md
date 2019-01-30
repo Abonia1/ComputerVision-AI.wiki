@@ -13,3 +13,5 @@ our eyes have many more green receptors than red or blue receptors, the value fo
 our eyes have many more green receptors than red or blue receptors, the value for green should be weighted more heavily in the greyscale function.
 <br>
 After applying greyscale filter we get output image as gray
+<br>
+![Greyscale Image](https://cdn-images-1.medium.com/max/1600/1*h61dWlBIMRbA9s89_bpReg.png)
