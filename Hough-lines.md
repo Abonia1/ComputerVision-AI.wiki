@@ -16,6 +16,7 @@ The Hough transform instead uses a polar coordinates- / trigonometric- style rep
 ![Hough Transform](https://upload.wikimedia.org/wikipedia/commons/e/e6/R_theta_line.GIF)
 
 <br>
-This distinction isn’t super important (for our understanding), since the space is still being parametrized in 2-dimensions, and the logic is exactly the same, but this trigonometric representation does help with the fact that we can’t express completely vertical lines with the y = mx + b equation.
+This distinction isn’t super important (for our understanding), since the space is still being parametrized in 2-dimensions, and the logic is exactly the same, but this trigonometric representation does help with the fact that we can’t express completely vertical lines with the y = mx + b equation.<br>
+
 So after this step image would look like:
-![Hough lines](https://cdn-images-1.medium.com/max/1200/1*w_BkcH5GhyBd_LeblrZ9Ug.png)
+![hough line](https://cdn-images-1.medium.com/max/1200/1*w_BkcH5GhyBd_LeblrZ9Ug.png)
