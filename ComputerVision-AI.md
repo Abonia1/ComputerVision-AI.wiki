@@ -1,4 +1,6 @@
 ### ComputerVision-AI 
+  For to have better understanding CV I incorporate self driving car project 
+  Self Driving software would use sensor and input data to algorithmically generate driving instructions, and the hardware would execute these driving instruction within the actual car.
 # Linear Method of Learning:
 1.Learn multivariable calculus<br>
 2.Learn linear algebra<br>
