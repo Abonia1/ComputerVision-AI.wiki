@@ -1,16 +1,16 @@
-Welcome to the ComputerVision-AI wiki!
+### ComputerVision-AI 
 # Linear Method of Learning:
-1.Learn multivariable calculus
-2.Learn linear algebra
-3.Learn basic computer science fundamentals
-4.Learn about general machine learning concepts
-5.Learn about computer vision concepts
+1.Learn multivariable calculus<br>
+2.Learn linear algebra<br>
+3.Learn basic computer science fundamentals<br>
+4.Learn about general machine learning concepts<br>
+5.Learn about computer vision concepts<br>
 6.Learn how computer vision is applied to create self-driving car software
 
-# V-Method of Learning  
-1.Research 
-2.Apply concepts directly
-3.with the knowledge of linear algebra, and computer science fundamentals
+# V-Method of Learning: 
+1.Research <br>
+2.Apply concepts directly <br>
+3.with the knowledge of linear algebra, and computer science fundamentals <br>
 
 
 Note:Do it with entry point to learn the relevant underlying concepts in a tangible, organized, and hierarchical way
