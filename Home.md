@@ -7,7 +7,7 @@ Welcome to the ComputerVision-AI wiki!
 5.Learn about computer vision concepts
 6.Learn how computer vision is applied to create self-driving car software
 
-# V-Method of Learning works 
+# V-Method of Learning  
 1.Research 
 2.Apply concepts directly
 3.with the knowledge of linear algebra, and computer science fundamentals
