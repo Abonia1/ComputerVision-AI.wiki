@@ -3,7 +3,7 @@ https://www.youtube.com/watch?v=eLTLtUVuuy4<br>
 imread-takes image and multidimnsional numpy array
 waitkey:specify amt of msec-display window
 
-**Edge detectio,n algo**<br>
+**Edge detection algo**<br>
 
 img processing<br>
 
