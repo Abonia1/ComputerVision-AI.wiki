@@ -18,10 +18,10 @@ gradient image wud be like grayscale image in page grayscale img processing page
 
 
 img processing as mentioned in pages<br>
-**CONVER IMG TO GRAYSCALE**<br>
+**CONVER IMG TO GRAYSCALE**to reduce computational weight convert three channel(RGB) to one (gray)<br>
 **REDUCE NOISE**GAUSSIAN FILTER<br>kernel convolution<br>
-<br>
-<br>
+**finding lane line canny**edge is place sharp chg in color or intensity <br>
+**black mask image and detect lines with triangular polygonal **<br>
 <br>
 <br>
 <br>
